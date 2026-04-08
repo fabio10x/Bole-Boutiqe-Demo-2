@@ -1,7 +1,7 @@
 import { useState } from "react";
 import { supabase } from "../supabaseClient.js";
-import AdminForm from "../components/AdminForm.jsx";
-import AdminList from "../components/AdminList.jsx";
+import AdminForm from "../Components/AdminForm.jsx";
+import AdminList from "../Components/AdminList.jsx";
 
 export default function AdminPanel({ products, loading, onDelete, onStockChange, onSaveProduct }) {
   const [formName, setFormName] = useState("");

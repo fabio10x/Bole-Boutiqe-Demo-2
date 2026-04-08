@@ -1,4 +1,4 @@
-import ProductList from "../components/ProductList.jsx";
+import ProductList from "../Components/ProductList.jsx";
 
 export default function ShopView({ products, loading }) {
   if (loading) {

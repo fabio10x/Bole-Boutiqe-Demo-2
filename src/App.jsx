@@ -1,6 +1,6 @@
 import { useState, useEffect } from "react";
 import { supabase } from "./supabaseClient.js";
-import Header from "./components/Header.jsx";
+import Header from "./Components/Header.jsx";
 import ShopView from "./Pages/ShopView.jsx";
 import AdminPanel from "./Pages/AdminPanel.jsx";
 
